@@ -1,0 +1,28 @@
+[project]
+name = "whatsapp-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "faster-whisper>=1.2.1",
+    "langchain==0.3.25",
+    "langchain-community==0.3.25",
+    "pyttsx3>=2.99",
+    "sounddevice>=0.5.5",
+    "streamlit>=1.57.0",
+    "langchain-ollama>=0.2.0",
+    "soundfile>=0.12.1",
+    "langchain-google-genai>=2.1.12",
+    "python-dotenv>=1.2.2",
+    "fastapi>=0.137.1",
+    "uvicorn>=0.47.0",
+]
+
+[tool.uv]
+managed = true
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.29.0",
+]
